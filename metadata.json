@@ -1,0 +1,5 @@
+{
+  "name": "Video finder.",
+  "description": "An AI-powered agent that identifies and searches for YouTube videos based on partial text, fragments, or unique identifiers",
+  "requestFramePermissions": []
+}
